@@ -1,4 +1,5 @@
 
+
 # Tournament Rules and Regulations
 
 ## Table of Contents
@@ -207,15 +208,21 @@
 
   * 4.3.1.1 At the start of overtime, all existing tactical timeouts saved from regulation are removed. Each team is awarded one tactical timeout for each overtime period.
 
-* 4.3.2 All teams are given the ability to activate technical time-outs during any Freeze-Time. All forms of communication except communication with an admin are prohibited during technical time-outs, and will result in a penalty.
+* 4.3.2 All teams are given the ability to activate technical time-outs during any Freeze-Time.
 
   * 4.3.2.1 All technical timeouts require a clearly stated reason in All Chat by the team that initiates it and must be acknowledged by a match admin before being ended.
+  
+  * 4.3.2.2 For Offline Events: During a technical timeout all players must keep their headsets on and they cannot communicate with their teammates. This includes all forms of communication including, but not limited to, chat, voice or any non-verbal communication.
+  
+  * 4.3.2.3 For Online Events: There are no communication restrictions, however, all player are required to remain tabbed-in to their game to receive updates from admins. 
 
 ### 4.4 Coaching
 
-* 4.4.1 Depending on available hardware, coaches may or may not have access to team communications. In the event that a coach does not have access, they are not permitted to interact verbally with the team at any point during a live match.
+* 4.4.1 For Offline Events: Depending on available hardware, coaches may or may not have access to team communications. In the event that a coach does not have access, they are not permitted to interact verbally with the team at any point during a live match.
 
-* 4.4.2 If a coach is provided access to team communications, they will only be allowed to speak to players during the team's allotted tactical time-outs (3 per map). Any communication outside of tactical timeouts will result in penalties.
+* 4.4.2 For Offline Events: If a coach is provided access to team communications, they will only be allowed to speak to players during the team's allotted tactical time-outs (3 per map). Any communication outside of tactical timeouts will result in penalties.
+
+* 4.4.3 For Online Events: There are no communication restrictions for coaches. They may communicate during all phases of the game. 
 
 ### 4.5 Event Formats and Active Maps
 
