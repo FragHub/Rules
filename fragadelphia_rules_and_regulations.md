@@ -27,7 +27,7 @@
    - [4.3 Time-outs](#time-outs)
    - [4.4 Coaching](#coaching)
    - [4.5 Event Formats and Active Maps](#event-formats-and-active-maps)
-   - [4.6 Third Party Programs and PC Security Protocols](#third-party-programs-and-pc-security-protocols)
+   - [4.6 Game Integrity](#game-integrity)
    - [4.7 Seeding Formula and Placement](#seeding-formula-and-placement)
    - [4.8 Event Disruptions](#event-disruptions)
    - [4.9 Match Settings](#match-settings)
@@ -311,11 +311,11 @@
 
 * 4.6.3 Players may not use programs that will alter or change the default coding of the game.
 
-* 4.6.4 All players must use the computers and monitors supplied by Frag. No other computers or monitors may be used for any purpose.
+* 4.6.4 For Offline Events: All players must use the computers and monitors supplied by Frag. No other computers or monitors may be used for any purpose.
 
 * 4.6.5 For Online Events: Unless told otherwise, all participants are required to use Akros Anti-cheat. Additionally, unless told otherwise, all participants are required to use Tournament Mode for extra security. The specific requirements per-event will be communicated directly to teams. You will not be able to play on FRAG platform servers if you are banned by Akros. 
 
-*  4.6.6 For Online Events: Participants may be required to provide FRAG with up to two camera feeds including views of their setup, face, and or surrounding play area.
+* 4.6.6 For Online Events: Participants may be required to provide FRAG with up to two camera feeds including views of their setup, face, and or surrounding play area.
 
 ### 4.7 Seeding Formula and Placement
 
@@ -341,7 +341,7 @@
 
 * 4.9.1 The match settings are configured as follows:
 
-  * Rounds: 24 (mp_maxrounds_24)
+  * Rounds: 24 (mp_maxrounds 24)
 
   * Round Time: 1 minute 55 seconds (mp_roundtime 1.92)
 
