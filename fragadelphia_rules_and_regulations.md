@@ -66,9 +66,9 @@
 
   * 1.2.1.3 For every match that a team is unable to play with their Original Roster Core, they will receive a forfeit.
 
-* 1.2.2 Frag rosters will lock 17 days before the tournament. Changes to the team's submitted Frag roster cannot be made after this 17 day period. (See 1.4 below for substitution rules)
+* 1.2.2 Frag rosters will lock 10 days before the tournament. Changes to the team's submitted Frag roster cannot be made after this 10 day period. (See 1.4 below for substitution rules)
 
-  * 1.2.2.1 If a team cannot attend they must inform Frag using the Discord ticket system before the 17 day roster lock. If a team fails to inform Frag of their inability to attend after the 17 day roster lock, the submitted Frag roster will be seeded into the tournament and all matches will be recorded as forfeits.
+  * 1.2.2.1 If a team cannot attend they must inform Frag using the Discord ticket system before the 10 day roster lock. If a team fails to inform Frag of their inability to attend after the 10 day roster lock, the submitted Frag roster will be seeded into the tournament and all matches will be recorded as forfeits.
 
 * 1.2.3 Any roster change that does not break a team's Original Roster Core can be made before the roster lock.
 
