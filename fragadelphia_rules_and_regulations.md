@@ -1,5 +1,6 @@
 
 
+
 # Tournament Rules and Regulations
 
 ## Table of Contents
@@ -129,6 +130,8 @@
 * 2.1.3 Attendees shall NOT share or relay any information about a live match to players participating in any match.
 
 * 2.1.4 All attendees must adhere to venue policies as well as the rules defined in this section. Venues may have penalties that differ from Frag's enforceable at the venue staff's discretion.
+
+* 2.1.5 For Online Events: All participants must be playing from the country or region where the event was announced. This will typically be North and Central America for FRAG events. 
 
 ### 2.2 Bag Policy
 
@@ -300,15 +303,19 @@
 
 * 4.5.5 Frag events will use the current active duty map pool as decided by Valve.
 
-### 4.6 Third Party Programs and PC Security Protocols
+### 4.6 Game Integrity
 
 * 4.6.1 The use of any software that could be used for cheating is strictly forbidden. The Head Admin shall have sole discretion in deciding what software is allowed.
 
-* 4.6.2 The head admin reserves the right to use any method they deem necessary to inspect participants and their equipment, with or without prior notice. Participants are not allowed to refuse these inspections.
+* 4.6.2 For Offline Events: The head admin reserves the right to use any method they deem necessary to inspect participants and their equipment, with or without prior notice. Participants are not allowed to refuse these inspections.
 
 * 4.6.3 Players may not use programs that will alter or change the default coding of the game.
 
 * 4.6.4 All players must use the computers and monitors supplied by Frag. No other computers or monitors may be used for any purpose.
+
+* 4.6.5 For Online Events: Unless told otherwise, all participants are required to use Akros Anti-cheat. Additionally, unless told otherwise, all participants are required to use Tournament Mode for extra security. The specific requirements per-event will be communicated directly to teams. You will not be able to play on FRAG platform servers if you are banned by Akros. 
+
+*  4.6.6 For Online Events: Participants may be required to provide FRAG with up to two camera feeds including views of their setup, face, and or surrounding play area.
 
 ### 4.7 Seeding Formula and Placement
 
@@ -420,7 +427,7 @@
 
 **Original Roster Core**: 3 of the 5 originally submitted players.
 
-**Team Form**: The form sent to Team Captains to collect their initial roster information.
+**Team Form**: The form ticket purchasers are given to collect their initial roster information.
 
 **Head Admin**: The admin responsible for the event.
 
