@@ -69,15 +69,17 @@
 
 * 1.2.2 Frag rosters will lock 10 days before the tournament. Changes to the team's submitted Frag roster cannot be made after this 10 day period. (See 1.4 below for substitution rules)
 
-  * 1.2.2.1 If a team cannot attend they must inform Frag using the Discord ticket system before the 10 day roster lock. If a team fails to inform Frag of their inability to attend after the 10 day roster lock, the submitted Frag roster will be seeded into the tournament and all matches will be recorded as forfeits.
+  * 1.2.2.1 If a team cannot attend they must inform Frag using the Discord ticket system before the 10 day roster lock. If a team fails to inform Frag of their inability to attend before the 10 day roster lock, the submitted Frag roster will be seeded into the tournament and all matches will be recorded as forfeits.
 
 * 1.2.3 Any roster change that does not break a team's Original Roster Core can be made before the roster lock.
 
-* 1.2.4 Teams can submit roster additions at check-in. These additions will incur a fee of 1/5th of a full price team pass per player.
+* 1.2.4 For Offline Events: Teams can submit roster additions at check-in. These additions will incur a fee of 1/5th of a full price team pass per player.
+
+* 1.2.5 For Online Events: Teams can submit roster additions during check-in via your team channel in Discord. These additions will incur a fee of 1/5th of a full price team pass per player.
 
 ### 1.3 Roster Limitations
 
-* 1.3.1 There are no limitations on gender or region for rostered players. All are welcome at Frag.
+* 1.3.1 For Offline Events: There are no limitations on gender or region for rostered players. All are welcome at Frag.
 
 ### 1.4 Substitutions
 
@@ -131,7 +133,7 @@
 
 * 2.1.4 All attendees must adhere to venue policies as well as the rules defined in this section. Venues may have penalties that differ from Frag's enforceable at the venue staff's discretion.
 
-* 2.1.5 For Online Events: All participants must be playing from the country or region where the event was announced. This will typically be North and Central America for FRAG events. 
+* 2.1.5 For Online Events: All participants must be playing from the country or region that was specified in the event announcement.
 
 ### 2.2 Bag Policy
 
@@ -217,7 +219,9 @@
   
   * 4.3.2.2 For Offline Events: During a technical timeout all players must keep their headsets on and they cannot communicate with their teammates. This includes all forms of communication including, but not limited to, chat, voice or any non-verbal communication.
   
-  * 4.3.2.3 For Online Events: There are no communication restrictions, however, all player are required to remain tabbed-in to their game to receive updates from admins. 
+  * 4.3.2.3 For Online Events: There are no communication restrictions, however, all player are required to remain tabbed-in to their game to receive updates from admins.
+ 
+  * 4.3.2.4 Once an admin has verified the issue is resolved, both teams must un-pause immediately.
 
 ### 4.4 Coaching
 
@@ -313,7 +317,7 @@
 
 * 4.6.4 For Offline Events: All players must use the computers and monitors supplied by Frag. No other computers or monitors may be used for any purpose.
 
-* 4.6.5 For Online Events: Unless told otherwise, all participants are required to use Akros Anti-cheat. Additionally, unless told otherwise, all participants are required to use Tournament Mode for extra security. The specific requirements per-event will be communicated directly to teams. You will not be able to play on FRAG platform servers if you are banned by Akros. 
+* 4.6.5 For Online Events: Unless told otherwise, all participants are required to use Akros Anti-cheat. Additionally, unless told otherwise, all participants are required to use Tournament Mode for extra security. The specific requirements per-event will be communicated directly to teams. You will not be able to play on FRAG platform servers if you are banned by Akros.
 
 * 4.6.6 For Online Events: Participants may be required to provide FRAG with up to two camera feeds including views of their setup, face, and or surrounding play area.
 
