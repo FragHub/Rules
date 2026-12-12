@@ -317,9 +317,13 @@
 
 * 4.6.4 For Offline Events: All players must use the computers and monitors supplied by Frag. No other computers or monitors may be used for any purpose.
 
-* 4.6.5 For Online Events: Unless told otherwise, all participants are required to use Akros Anti-cheat. Additionally, unless told otherwise, all participants are required to use Tournament Mode for extra security. The specific requirements per-event will be communicated directly to teams. You will not be able to play on FRAG platform servers if you are banned by Akros.
+* 4.6.5 For Online Events: Unless told otherwise, all participants are required to use Akros Anti-cheat. Additionally, unless told otherwise, all participants are required to use Tournament Mode for extra security. The specific requirements per-event will be communicated directly to teams.
 
-* 4.6.6 For Online Events: Participants may be required to provide FRAG with up to two camera feeds including views of their setup, face, and or surrounding play area.
+* 4.6.6 The Head Admin can disqualify a participant if they are banned by any common anti-cheat including, but not limited to, FACEIT, VAC, or Akros.
+
+   * 4.6.6.1 For Online Events: If a participant is banned on Akros they will not be able to play on FRAG servers.
+
+* 4.6.7 For Online Events: Participants may be required to provide FRAG with up to two camera feeds including views of their setup, face, and or surrounding play area.
 
 ### 4.7 Seeding Formula and Placement
 
